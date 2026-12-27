@@ -1,0 +1,11 @@
+name: Failure mode
+description: A rule that would have prevented a production failure
+labels: [failure-mode]
+body:
+  - type: textarea
+    id: failure
+    attributes: {label: What went wrong}
+    validations: {required: true}
+  - type: textarea
+    id: rule
+    attributes: {label: Rule that would prevent it}

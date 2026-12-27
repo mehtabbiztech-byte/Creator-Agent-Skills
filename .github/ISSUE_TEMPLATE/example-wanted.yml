@@ -1,0 +1,14 @@
+name: Worked example
+description: Share a production example for a skill
+labels: [example-wanted]
+body:
+  - type: input
+    id: skill
+    attributes: {label: Skill, placeholder: "e.g. mechanics-explainer-videos"}
+    validations: {required: true}
+  - type: textarea
+    id: brief
+    attributes: {label: Brief, description: "What was the job? Remove private account data."}
+  - type: textarea
+    id: result
+    attributes: {label: What happened, description: "What did the agent do, check, and deliver?"}
